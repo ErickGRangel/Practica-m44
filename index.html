@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="chatbot-container">
+            <div class="chat-header">
+                <h1>Chatbot</h1>
+                <p class="subtitle">Escribe tu mensaje y el chatbot responderá</p>
+            </div>
+            
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Hola! Soy un chatbot. Puedo responder a algunas preguntas basicas. 
+                        Prueba escribiendo "hola", "como estas", "que puedes hacer" o "adios".
+                    </div>
+                </div>
+            </div>
+            
+            <div class="input-container">
+                <input type="text" id="user-input" placeholder="Escribe tu mensaje aqui...">
+                <button id="send-button">Enviar</button>
+            </div>
+            
+            <div class="suggestions">
+                <p>Puedes probar con:</p>
+                <div class="suggestion-buttons">
+                    <button class="suggestion" data-question="hola">Hola</button>
+                    <button class="suggestion" data-question="como estas">Como estas?</button>
+                    <button class="suggestion" data-question="que puedes hacer">Que puedes hacer?</button>
+                    <button class="suggestion" data-question="adios">Adios</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="main.js"></script>
+</body>
+</html>
